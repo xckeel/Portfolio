@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="450" viewBox="0 0 720 450" fill="none">
+  <defs>
+    <linearGradient id="background" x1="20" y1="10" x2="700" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#273748"/>
+      <stop offset="1" stop-color="#152431"/>
+    </linearGradient>
+    <linearGradient id="chart" x1="382" y1="187" x2="382" y2="293" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5EEAD4" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="45" y="34" width="641" height="412" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+      <feOffset dy="9"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path fill="url(#background)" d="M0 0h720v450H0z"/>
+  <circle cx="612" cy="81" r="120" fill="#416276" fill-opacity=".19"/>
+  <circle cx="80" cy="385" r="127" fill="#3E6670" fill-opacity=".16"/>
+  <g filter="url(#shadow)">
+    <rect x="78" y="57" width="564" height="340" rx="12" fill="#F7F9FA"/>
+    <path d="M78 69a12 12 0 0 1 12-12h540a12 12 0 0 1 12 12v29H78z" fill="#E9EFF2"/>
+    <circle cx="97" cy="78" r="4" fill="#ED8B82"/>
+    <circle cx="111" cy="78" r="4" fill="#E9BE72"/>
+    <circle cx="125" cy="78" r="4" fill="#81BD99"/>
+    <rect x="96" y="113" width="111" height="265" rx="6" fill="#182B38"/>
+    <circle cx="116" cy="136" r="10" fill="#36BCA9"/>
+    <path d="m112 136 3 3 6-7" stroke="#E9F7F3" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="134" y="139" fill="#E8F0F2" font-family="Arial,sans-serif" font-size="9" font-weight="700">NORTHSTAR</text>
+    <rect x="108" y="162" width="86" height="27" rx="5" fill="#284653"/>
+    <rect x="116" y="172" width="8" height="7" rx="1.5" fill="#5EEAD4"/>
+    <text x="132" y="179" fill="#EAF5F6" font-family="Arial,sans-serif" font-size="8">Overview</text>
+    <rect x="116" y="204" width="8" height="8" rx="2" fill="#78909D"/>
+    <text x="132" y="212" fill="#91A4AC" font-family="Arial,sans-serif" font-size="8">Analytics</text>
+    <rect x="116" y="232" width="8" height="8" rx="2" fill="#78909D"/>
+    <text x="132" y="240" fill="#91A4AC" font-family="Arial,sans-serif" font-size="8">Customers</text>
+    <rect x="116" y="260" width="8" height="8" rx="2" fill="#78909D"/>
+    <text x="132" y="268" fill="#91A4AC" font-family="Arial,sans-serif" font-size="8">Reports</text>
+    <circle cx="116" cy="348" r="10" fill="#D6C0AE"/>
+    <text x="132" y="346" fill="#E9F0F1" font-family="Arial,sans-serif" font-size="7">Taylor Morgan</text>
+    <text x="132" y="357" fill="#8DA2AA" font-family="Arial,sans-serif" font-size="6">Workspace admin</text>
+    <text x="229" y="135" fill="#71828D" font-family="Arial,sans-serif" font-size="7" letter-spacing="1.4">MONDAY, OCTOBER 21</text>
+    <text x="229" y="158" fill="#20343F" font-family="Arial,sans-serif" font-size="18" font-weight="700">Good morning, Taylor</text>
+    <rect x="551" y="121" width="68" height="23" rx="5" fill="#F5F8F9" stroke="#DFE6E9"/>
+    <text x="585" y="136" fill="#51636D" font-family="Arial,sans-serif" font-size="7" text-anchor="middle">Last 30 days</text>
+    <rect x="229" y="174" width="116" height="68" rx="7" fill="#FFFFFF" stroke="#E5EAEC"/>
+    <text x="241" y="192" fill="#82919A" font-family="Arial,sans-serif" font-size="7">TOTAL REVENUE</text>
+    <text x="241" y="220" fill="#20343F" font-family="Arial,sans-serif" font-size="21" font-weight="700">$48,294</text>
+    <text x="241" y="233" fill="#2D9B78" font-family="Arial,sans-serif" font-size="7">↑ 12.8% this month</text>
+    <rect x="356" y="174" width="116" height="68" rx="7" fill="#FFFFFF" stroke="#E5EAEC"/>
+    <text x="368" y="192" fill="#82919A" font-family="Arial,sans-serif" font-size="7">ACTIVE USERS</text>
+    <text x="368" y="220" fill="#20343F" font-family="Arial,sans-serif" font-size="21" font-weight="700">2,847</text>
+    <text x="368" y="233" fill="#2D9B78" font-family="Arial,sans-serif" font-size="7">↑ 8.2% this month</text>
+    <rect x="483" y="174" width="136" height="68" rx="7" fill="#FFFFFF" stroke="#E5EAEC"/>
+    <text x="495" y="192" fill="#82919A" font-family="Arial,sans-serif" font-size="7">CONVERSION RATE</text>
+    <text x="495" y="220" fill="#20343F" font-family="Arial,sans-serif" font-size="21" font-weight="700">4.36%</text>
+    <text x="495" y="233" fill="#D18458" font-family="Arial,sans-serif" font-size="7">↓ 0.4% this month</text>
+    <rect x="229" y="254" width="252" height="121" rx="7" fill="#FFFFFF" stroke="#E5EAEC"/>
+    <text x="243" y="272" fill="#314650" font-family="Arial,sans-serif" font-size="8" font-weight="700">Revenue overview</text>
+    <text x="436" y="272" fill="#82919A" font-family="Arial,sans-serif" font-size="6">LAST 7 MONTHS</text>
+    <path d="M247 299h216m-216 21h216m-216 21h216m-216 21h216" stroke="#EDF1F2"/>
+    <path d="m251 350 32-19 28 8 31-27 30 12 29-36 29 14 31-24v79H251z" fill="url(#chart)"/>
+    <path d="m251 350 32-19 28 8 31-27 30 12 29-36 29 14 31-24" stroke="#23AF98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="430" cy="288" r="3.5" fill="#23AF98" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="492" y="254" width="127" height="121" rx="7" fill="#FFFFFF" stroke="#E5EAEC"/>
+    <text x="505" y="272" fill="#314650" font-family="Arial,sans-serif" font-size="8" font-weight="700">Top products</text>
+    <circle cx="513" cy="293" r="9" fill="#D8F1EB"/>
+    <text x="529" y="292" fill="#435760" font-family="Arial,sans-serif" font-size="7">Studio Planner</text>
+    <text x="529" y="302" fill="#83919A" font-family="Arial,sans-serif" font-size="6">348 orders</text>
+    <text x="601" y="298" fill="#304951" font-family="Arial,sans-serif" font-size="7" text-anchor="end">$12.4k</text>
+    <path d="M504 313h103" stroke="#EDF1F2"/>
+    <circle cx="513" cy="331" r="9" fill="#E5E0F5"/>
+    <text x="529" y="330" fill="#435760" font-family="Arial,sans-serif" font-size="7">Field Notes</text>
+    <text x="529" y="340" fill="#83919A" font-family="Arial,sans-serif" font-size="6">216 orders</text>
+    <text x="601" y="336" fill="#304951" font-family="Arial,sans-serif" font-size="7" text-anchor="end">$8.2k</text>
+    <path d="M504 351h103" stroke="#EDF1F2"/>
+    <circle cx="513" cy="365" r="7" fill="#EEDFD0"/>
+    <text x="529" y="368" fill="#435760" font-family="Arial,sans-serif" font-size="7">Other products</text>
+  </g>
+  <text x="48" y="425" fill="#B5CCD0" font-family="Arial,sans-serif" font-size="9" letter-spacing="3">ANALYTICS DASHBOARD  /  06</text>
+</svg>

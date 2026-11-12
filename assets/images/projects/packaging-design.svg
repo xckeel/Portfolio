@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="450" viewBox="0 0 720 450" fill="none">
+  <defs>
+    <linearGradient id="background" x1="35" y1="8" x2="684" y2="448" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E7E6D9"/>
+      <stop offset="1" stop-color="#C4CCB8"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="447" y1="160" x2="522" y2="381" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ADB69C"/>
+      <stop offset="1" stop-color="#727F66"/>
+    </linearGradient>
+    <linearGradient id="box" x1="240" y1="112" x2="384" y2="381" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1EFDF"/>
+      <stop offset="1" stop-color="#DDDCCB"/>
+    </linearGradient>
+    <filter id="shadow" x="165" y="62" width="411" height="412" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14"/>
+      <feOffset dy="15"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".2"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path fill="url(#background)" d="M0 0h720v450H0z"/>
+  <circle cx="365" cy="228" r="184" fill="#F3F0E3" fill-opacity=".38"/>
+  <path d="M0 377c123-43 245-57 372-32 111 22 230 9 348-32v137H0z" fill="#AEB9A3" fill-opacity=".46"/>
+  <g filter="url(#shadow)">
+    <path d="M240 118h147v259H240z" fill="url(#box)"/>
+    <path d="m387 118 18 12v247l-18 0z" fill="#C4C5B1"/>
+    <path d="M256 136h115v220H256z" stroke="#D2D1BF"/>
+    <text x="313" y="175" fill="#758468" font-family="Arial,sans-serif" font-size="8" letter-spacing="3" text-anchor="middle">WILD / ROOT</text>
+    <path d="M314 206c-18-22-37-4-29 9 7 12 23 10 29 24 7-14 23-12 29-24 8-13-11-31-29-9Z" fill="#819274"/>
+    <path d="M314 206v44" stroke="#657658" stroke-width="1.4"/>
+    <path d="M314 224c-8-7-15-8-21-7m21 16c8-8 14-10 21-9" stroke="#657658" stroke-width="1.2"/>
+    <text x="313" y="278" fill="#465240" font-family="Georgia,serif" font-size="19" text-anchor="middle">BOTANICAL</text>
+    <text x="313" y="300" fill="#465240" font-family="Georgia,serif" font-size="19" text-anchor="middle">CLEANSE</text>
+    <path d="M281 315h64" stroke="#B8BCA9"/>
+    <text x="313" y="334" fill="#79836D" font-family="Arial,sans-serif" font-size="7" letter-spacing="2" text-anchor="middle">GENTLE DAILY WASH</text>
+    <rect x="455" y="102" width="48" height="39" rx="6" fill="#D8D5C5"/>
+    <path d="M450 115h58v28h-58z" fill="#BFC2AF"/>
+    <rect x="438" y="137" width="83" height="228" rx="24" fill="url(#bottle)"/>
+    <rect x="444" y="145" width="71" height="212" rx="20" stroke="#D9DDC7" stroke-opacity=".42"/>
+    <path d="M446 250c18 9 41 9 67-1v86c0 12-10 22-22 22h-23c-12 0-22-10-22-22z" fill="#9EA98C" fill-opacity=".44"/>
+    <text x="479" y="218" fill="#F1EFDF" font-family="Arial,sans-serif" font-size="8" letter-spacing="2" text-anchor="middle">WILD / ROOT</text>
+    <path d="M479 236c-13-15-27-3-21 7 5 8 17 7 21 17 5-10 17-9 22-17 6-10-8-22-22-7Z" stroke="#E1E3D0" stroke-width="1.3"/>
+    <path d="M479 237v28m0-14c-6-5-10-6-14-5m14 11c5-6 9-7 14-6" stroke="#E1E3D0" stroke-width="1"/>
+    <text x="479" y="286" fill="#F5F1E5" font-family="Georgia,serif" font-size="13" text-anchor="middle">BOTANICAL</text>
+    <text x="479" y="301" fill="#F5F1E5" font-family="Georgia,serif" font-size="13" text-anchor="middle">CLEANSE</text>
+    <path d="M460 312h38" stroke="#D9DDC7" stroke-opacity=".65"/>
+    <text x="479" y="328" fill="#E5E5D3" font-family="Arial,sans-serif" font-size="6" letter-spacing="1.6" text-anchor="middle">300 ML / 10 FL OZ</text>
+  </g>
+  <path d="M151 350c24-30 39-41 64-49m-46 69c34-13 54-15 76-8m347-67c26 11 41 25 57 49m-43-56c26-3 43-1 67 9" stroke="#819274" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="153" cy="351" rx="9" ry="19" transform="rotate(42 153 351)" fill="#829275"/>
+  <ellipse cx="183" cy="370" rx="10" ry="22" transform="rotate(70 183 370)" fill="#93A186"/>
+  <ellipse cx="610" cy="344" rx="9" ry="18" transform="rotate(-42 610 344)" fill="#829275"/>
+  <ellipse cx="646" cy="370" rx="10" ry="22" transform="rotate(-67 646 370)" fill="#93A186"/>
+  <text x="51" y="417" fill="#56634C" font-family="Arial,sans-serif" font-size="9" letter-spacing="3">PACKAGING DESIGN  /  05</text>
+</svg>

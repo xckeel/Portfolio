@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="450" viewBox="0 0 720 450" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="366" y1="28" x2="354" y2="354" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#273B59"/>
+      <stop offset=".48" stop-color="#D77F68"/>
+      <stop offset="1" stop-color="#F2B47C"/>
+    </linearGradient>
+    <linearGradient id="mountain" x1="360" y1="170" x2="360" y2="394" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#566579"/>
+      <stop offset="1" stop-color="#202E3C"/>
+    </linearGradient>
+    <linearGradient id="front" x1="357" y1="268" x2="359" y2="410" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#344753"/>
+      <stop offset="1" stop-color="#101A23"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="360" y1="24" x2="360" y2="426" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08111F" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#08111F" stop-opacity=".68"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h720v450H0z"/>
+  <circle cx="523" cy="133" r="49" fill="#FFD29E" fill-opacity=".88"/>
+  <circle cx="523" cy="133" r="73" fill="#FFD29E" fill-opacity=".12"/>
+  <path d="m0 289 118-76 79 54 111-120 94 92 92-72 74 52 75-62 77 45v248H0z" fill="#8C8B91"/>
+  <path d="m0 319 119-106 76 54 113-120 94 92 92-72 75 55 74-65 77 47v246H0z" fill="url(#mountain)"/>
+  <path d="m263 242 45-95 40 39 36-19 32 61-52-30-29 18-21-19z" fill="#D4D4D0"/>
+  <path d="m466 226 27-59 32 23 43-34 25 59-40-26-29 23-22-12z" fill="#E4D5C4"/>
+  <path d="m0 347 157-61 96 63 123-75 76 51 142-82 126 61v146H0z" fill="url(#front)"/>
+  <path d="M0 374c94-33 145-18 231 7 103 29 176-7 267-29 93-23 157-3 222 26v72H0z" fill="#172C30"/>
+  <path d="M72 450c78-62 141-66 207-50 52 13 95 14 150 0 70-18 133-12 219 50" stroke="#E3A473" stroke-opacity=".58" stroke-width="2"/>
+  <path d="M0 0h720v450H0z" fill="url(#shade)"/>
+  <rect x="1" y="1" width="718" height="448" rx="1" stroke="#F2DFC8" stroke-opacity=".34" stroke-width="2"/>
+  <text x="47" y="53" fill="#F6E5D3" font-family="Arial,sans-serif" font-size="9" letter-spacing="3">NORTH / OUTDOOR STORIES</text>
+  <path d="M360 167c-19 0-35 16-35 35s16 35 35 35 35-16 35-35-16-35-35-35Zm-8 20 24 15-24 15v-30Z" fill="#FFF5E7" fill-opacity=".94"/>
+  <text x="360" y="311" fill="#FFF0DE" font-family="Georgia,serif" font-size="39" text-anchor="middle">Into the quiet</text>
+  <path d="M324 326h72" stroke="#F2C18D" stroke-width="1.5"/>
+  <text x="360" y="348" fill="#FAE5D1" font-family="Arial,sans-serif" font-size="8" letter-spacing="3" text-anchor="middle">FIND THE ROAD LESS RUSHED</text>
+  <text x="48" y="417" fill="#F5D4B5" font-family="Arial,sans-serif" font-size="9" letter-spacing="3">CAMPAIGN FILM  /  04</text>
+</svg>

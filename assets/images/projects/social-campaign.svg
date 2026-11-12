@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="450" viewBox="0 0 720 450" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="720" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E4AB87"/>
+      <stop offset="1" stop-color="#C96A50"/>
+    </linearGradient>
+    <linearGradient id="poster" x1="207" y1="45" x2="418" y2="366" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7E5CB"/>
+      <stop offset="1" stop-color="#EFC79C"/>
+    </linearGradient>
+    <filter id="shadow" x="166" y="13" width="380" height="430" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="13"/>
+      <feOffset dy="14"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".25"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path fill="url(#background)" d="M0 0h720v450H0z"/>
+  <circle cx="620" cy="91" r="110" fill="#F3C7A4" fill-opacity=".34"/>
+  <circle cx="98" cy="348" r="153" fill="#A3473A" fill-opacity=".25"/>
+  <path d="M0 365c143-82 245-75 371-18 126 57 235 36 349-15v118H0z" fill="#A74D3C" fill-opacity=".54"/>
+  <g filter="url(#shadow)">
+    <rect x="195" y="42" width="207" height="329" rx="2" fill="url(#poster)"/>
+    <path d="M210 58h177v297H210z" stroke="#D9A984"/>
+    <circle cx="300" cy="157" r="52" fill="#DA8D66"/>
+    <path d="M253 157a47 47 0 0 1 94 0v9h-94z" fill="#6B4037"/>
+    <path d="M274 154c3 5 7 7 12 7m29-7c-3 5-7 7-12 7" stroke="#523830" stroke-width="2" stroke-linecap="round"/>
+    <path d="M287 177q13 10 26 0" stroke="#9D4F42" stroke-width="2" stroke-linecap="round"/>
+    <path d="M247 248c5-40 25-61 53-61s48 21 53 61z" fill="#56705B"/>
+    <path d="M262 211c-19 6-29 21-33 38m116-38c19 6 29 21 33 38" stroke="#BA7358" stroke-width="5" stroke-linecap="round"/>
+    <rect x="246" y="224" width="107" height="20" rx="10" fill="#F5DDC3"/>
+    <text x="299" y="238" fill="#A54C3E" font-family="Arial,sans-serif" font-size="7" font-weight="700" letter-spacing="2" text-anchor="middle">GOOD THINGS GROW</text>
+    <text x="300" y="279" fill="#533D32" font-family="Georgia,serif" font-size="27" text-anchor="middle">Make room</text>
+    <text x="300" y="307" fill="#533D32" font-family="Georgia,serif" font-size="27" text-anchor="middle">to bloom.</text>
+    <path d="M268 326h64" stroke="#BD7957"/>
+    <text x="300" y="343" fill="#7F5E49" font-family="Arial,sans-serif" font-size="7" letter-spacing="2" text-anchor="middle">A LITTLE MORE YOU</text>
+    <rect x="430" y="91" width="133" height="133" rx="3" fill="#405C4A"/>
+    <path d="M430 200c34-29 59-46 89-58 17-6 31-15 44-28v110H430z" fill="#78926C"/>
+    <circle cx="526" cy="122" r="19" fill="#E8B47A"/>
+    <text x="446" y="185" fill="#FFF0D7" font-family="Georgia,serif" font-size="18">grow your</text>
+    <text x="446" y="205" fill="#FFF0D7" font-family="Georgia,serif" font-size="18">own way</text>
+    <rect x="449" y="239" width="106" height="106" rx="3" fill="#F0D8B9"/>
+    <circle cx="502" cy="279" r="22" fill="#D77B5D"/>
+    <path d="M502 263v31m-15-16h30m-25-11 21 21m0-21-21 21" stroke="#F8E8CF"/>
+    <text x="502" y="323" fill="#69473C" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="2" text-anchor="middle">BLOOM DAILY</text>
+  </g>
+  <text x="51" y="417" fill="#783F33" font-family="Arial,sans-serif" font-size="9" letter-spacing="3">SOCIAL CAMPAIGN  /  03</text>
+</svg>
