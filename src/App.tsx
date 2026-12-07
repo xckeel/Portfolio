@@ -259,7 +259,7 @@ function App() {
   const [activeFilter, setActiveFilter] = useState<"all" | Category>("all");
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [sent, setSent] = useState(false);
+  const [emailOpened, setEmailOpened] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState("");
   const navRef = useRef<HTMLElement>(null);
@@ -343,12 +343,15 @@ function App() {
 
   const handleContactSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    const form = event.currentTarget;
-    setSent(true);
-    window.setTimeout(() => {
-      setSent(false);
-      form.reset();
-    }, 4000);
+    const data = new FormData(event.currentTarget);
+    const name = String(data.get("name") ?? "");
+    const email = String(data.get("email") ?? "");
+    const subject = String(data.get("subject") ?? "Project inquiry");
+    const message = String(data.get("message") ?? "");
+    const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+    window.location.href = `mailto:xckeel@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    setEmailOpened(true);
+    window.setTimeout(() => setEmailOpened(false), 5000);
   };
 
   return (
@@ -636,8 +639,8 @@ function App() {
                 <div className="contact-socials">
                   <p className="eyebrow">Elsewhere</p>
                   <div>
-                    {["LinkedIn", "Behance", "Dribbble", "Instagram"].map((name) => (
-                      <a key={name} href="#" aria-label={name}>{name} <span aria-hidden="true">↗</span></a>
+                    {[["LinkedIn", "https://www.linkedin.com/in/exequiel-valenton/"]].map(([name, href]) => (
+                      <a key={name} href={href} aria-label={name} target="_blank" rel="noreferrer">{name} <span aria-hidden="true">↗</span></a>
                     ))}
                   </div>
                 </div>
@@ -662,12 +665,14 @@ function App() {
                   <span>Message</span>
                   <textarea name="message" rows={4} placeholder="Tell me about your project..." required />
                 </label>
-                <button className="btn-light" type="submit" disabled={sent}>
-                  {sent ? "Message sent" : "Send message"}
-                  <Icon name={sent ? "ph-check" : "ph-arrow-up-right"} bold />
+                <button className="btn-light" type="submit" disabled={emailOpened}>
+                  {emailOpened ? "Opening email" : "Send message"}
+                  <Icon name={emailOpened ? "ph-envelope-simple" : "ph-arrow-up-right"} bold />
                 </button>
                 <p className="form-note" role="status">
-                  {sent ? "Thanks. I'll get back to you within 24 hours." : "Usually replies within 24 hours."}
+                  {emailOpened
+                    ? "Your email app should open with the message ready to send."
+                    : "This opens your email app with the message prepared. Replies within 24 hours."}
                 </p>
               </form>
             </div>
