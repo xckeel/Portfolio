@@ -3,11 +3,13 @@ export default {
   theme: {
     extend: {
       colors: {
-        accent: "#06b6d4",
-        "accent-light": "#22d3ee",
+        paper: "#f3efe6",
+        ink: "#191714",
+        accent: "#d0402a",
       },
       fontFamily: {
         sans: ["Inter", "sans-serif"],
+        serif: ["Instrument Serif", "serif"],
         mono: ["JetBrains Mono", "monospace"],
       },
     },

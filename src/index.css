@@ -2,9 +2,11 @@
 @config "../tailwind.config.js";
 
 @theme {
-  --color-accent: #06b6d4;
-  --color-accent-light: #22d3ee;
+  --color-paper: #f3efe6;
+  --color-ink: #191714;
+  --color-accent: #d0402a;
   --font-sans: "Inter", sans-serif;
+  --font-serif: "Instrument Serif", serif;
   --font-mono: "JetBrains Mono", monospace;
 }
 
